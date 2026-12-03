@@ -147,7 +147,7 @@ Khi increase() chạy trong lúc render, nó gọi setCount(count + 1) làm thay
 
 ## THÔNG TIN NỘP BÀI
 
-- GitHub repository: https://github.com/longacma78/react-Native/tree/main/baikiemtra
+- GitHub repository: https://github.com/DanhNguyen20/react-native-pretest/tree/main/BKT
 - Commit khi hết giờ: [Chưa trả lời]
 - Đã đưa App.js: Có
 - Đã đưa TRA_LOI.md: Có
