@@ -1,0 +1,10 @@
+const router = require("express").Router();
+const c = require("../controllers/workCenterController");
+const { protectApi, apiRoles } = require("../middleware/auth");
+router.use(protectApi);
+router.get("/", c.list);
+router.post("/", apiRoles("admin", "planner"), c.create);
+router.get("/:id", c.get);
+router.put("/:id", apiRoles("admin", "planner"), c.update);
+router.delete("/:id", apiRoles("admin"), c.remove);
+module.exports = router;

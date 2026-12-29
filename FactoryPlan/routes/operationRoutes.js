@@ -1,0 +1,10 @@
+const router = require("express").Router();
+const c = require("../controllers/operationController");
+const { protectApi, apiRoles } = require("../middleware/auth");
+router.use(protectApi);
+router.get("/", c.list);
+router.post("/", apiRoles("admin", "planner", "supervisor"), c.create);
+router.get("/:id", c.get);
+router.put("/:id", apiRoles("admin", "planner", "supervisor"), c.update);
+router.delete("/:id", apiRoles("admin", "planner"), c.remove);
+module.exports = router;

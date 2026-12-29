@@ -1,0 +1,1 @@
+const r=require('express').Router();const c=require('../controllers/shopfloorController');const {protectApi,apiRoles}=require('../middleware/auth');r.use(protectApi);r.get('/orders',c.myOrders);r.patch('/orders/:id/status',c.updateStatus);r.post('/reports',c.report);r.post('/stops',c.stop);r.post('/handovers',c.handover);r.get('/history',c.history);module.exports=r;

@@ -1,0 +1,29 @@
+<%- include("partials/header") %>
+<div class="login-shell">
+  <div class="login-art">
+    <a class="login-brand" href="/">FACTORY<span>PLAN</span></a>
+    <div class="login-copy">
+      <div class="eyebrow">JOIN FACTORY OPERATIONS</div>
+      <h1>Một tài khoản.<br><em>Một hệ thống.</em></h1>
+      <p>Tạo tài khoản công nhân để nhận lệnh, cập nhật sản lượng và phối hợp cùng các bộ phận trên Factory Plan.</p>
+      <div class="login-stats"><div><b>01</b><small>REGISTER</small></div><div><b>02</b><small>CONNECT</small></div><div><b>03</b><small>OPERATE</small></div></div>
+    </div>
+  </div>
+  <div class="login-panel">
+    <div class="login-card">
+      <div class="eyebrow">FACTORY OPERATIONS</div>
+      <h2>Tạo tài khoản mới</h2>
+      <p class="muted">Đăng ký tài khoản công nhân để sử dụng hệ thống.</p>
+      <%- include("partials/flash") %>
+      <form method="post" action="/register">
+        <label>Họ và tên</label><input type="text" name="fullName" placeholder="Nguyễn Văn A" minlength="2" maxlength="80" required autocomplete="name">
+        <label>Email</label><input type="email" name="email" placeholder="name@factory.com" required autocomplete="email">
+        <label>Mật khẩu</label><input type="password" name="password" placeholder="Tối thiểu 6 ký tự" minlength="6" required autocomplete="new-password">
+        <label>Nhập lại mật khẩu</label><input type="password" name="confirmPassword" placeholder="Nhập lại mật khẩu" minlength="6" required autocomplete="new-password">
+        <button class="btn primary full">Đăng ký tài khoản <span>→</span></button>
+      </form>
+      <div class="auth-switch">Đã có tài khoản? <a href="/login">Đăng nhập</a></div>
+      <div class="login-foot"><a href="/">← Quay về trang giới thiệu</a><br><br>FACTORY PLAN · PRODUCTION MANAGEMENT</div>
+    </div>
+  </div>
+</div></body></html>
