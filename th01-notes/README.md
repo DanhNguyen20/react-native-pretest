@@ -53,7 +53,7 @@ https://snack.expo.dev/@nguyenthanhdanh/notes-app
 
 ## 7. Link GitHub
 
-Link: [Dán link GitHub tại đây]
+Link: https://github.com/DanhNguyen20/react-native-pretest/tree/main/th01-notes
 
 ## 8. Kết luận
 
